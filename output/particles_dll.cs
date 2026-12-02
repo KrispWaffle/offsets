@@ -1,5 +1,5 @@
 // Generated using https://github.com/a2x/cs2-dumper
-// 2026-12-01 09:52:09.592747400 UTC
+// 2026-12-02 00:04:20.999381700 UTC
 
 namespace CS2Dumper.Schemas {
     // Module: particles.dll
