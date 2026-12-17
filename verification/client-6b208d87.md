@@ -13,7 +13,7 @@ None. The manifest keeps schema_version 3 / midnight-build-data-v3 and the pinne
 
 ## What moved: client
 
-The 6b171503 client (kept on disk, with the manifest that matched it) was used as the reference image. Code moved by different amounts per region: 49 of the 82 client spans by +0x1370, 12 by +0x9b0, 3 by +0x20 (private_material thunks 13 and 14, plus the glove helper's neighbour), and 18 are at the same RVA. 8 of the 20 signature patterns are at the same addresses and 12 shifted; every pattern keeps its hit count.
+The 6b171503 client (kept on disk, with the manifest that matched it) was used as the reference image. Code moved by different amounts per region: 49 of the 82 client spans by +0x1370, 12 by +0x9b0, 3 by +0x20 (private_material thunks 13 and 14 and the world-gloves spawn function, material_retire 6), and 18 are at the same RVA. 8 of the 20 signature patterns are at the same addresses and 12 shifted; every pattern keeps its hit count.
 
 ## Client span verification
 
